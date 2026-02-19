@@ -1,0 +1,55 @@
+{
+  "name": "shopify-ecommerce-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Shopify E-Commerce Platform",
+  "private": true,
+  "homepage": "./",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.15.0",
+    "axios": "^1.5.0",
+    "react-icons": "^4.11.0",
+    "tailwindcss": "^3.3.0",
+    "stripe": "^13.5.0",
+    "@stripe/react-stripe-js": "^2.2.0",
+    "@stripe/stripe-js": "^1.46.0",
+    "zustand": "^4.4.0",
+    "react-toastify": "^9.1.3",
+    "react-loading-skeleton": "^3.3.0",
+    "swiper": "^10.2.0",
+    "react-slick": "^0.29.0",
+    "date-fns": "^2.30.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/jest-dom": "^6.1.4",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
